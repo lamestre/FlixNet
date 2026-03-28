@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Seleção de perfis da Netflix - Interface responsiva">
+    <meta name="theme-color" content="#000000">
+    <title>NetFlix</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Previne zoom em input em iOS */
+        input[type="text"],
+        input[type="email"] {
+            font-size: 16px !important;
+        }
+    </style>
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema" title="Alternar entre modo claro e escuro">
+        <span class="theme-icon">🌙</span>
+    </button>
+    <header>
+        <div class="header-container">
+            <h1>Quem está assistindo?</h1>
+        </div>
+    </header>
+    <main>
+        <section class="profiles" aria-label="Seleção de perfis">
+            <article class="profile" role="button" tabindex="0">
+                <a href="./catalogo/catalogo.html" style="text-decoration: none; color: inherit;">
+                    <figure>
+                        <img src="./assets/perfil-1.png" alt="Um personagem gótico em estilo stop-motion empunhando um sabre de luz verde em uma vila sombria.">
+                        <figcaption>Luiz</figcaption>
+                    </figure>
+                </a>
+            </article>
+            <article class="profile" role="button" tabindex="0">
+                <a href="./catalogo/catalogo.html" style="text-decoration: none; color: inherit;">
+                    <figure>
+                        <img src="./assets/perfil-2.png" alt="Uma astronauta em uma nave espacial observando um planeta através da janela.">
+                        <figcaption>Luciana</figcaption>
+                    </figure>
+                </a>
+            </article>
+            <article class="profile" role="button" tabindex="0">
+                <a href="./catalogo/catalogo.html" style="text-decoration: none; color: inherit;">
+                    <figure>
+                        <img src="./assets/perfil-3.jpg" alt="Um menino escoteiro explorador feliz por ter encontrado o Paraiso das Cachoeiras..">
+                        <figcaption>Samuel</figcaption>
+                    </figure>
+                </a>
+            </article>
+            <article class="profile" role="button" tabindex="0">
+                <a href="./catalogo/catalogo.html" style="text-decoration: none; color: inherit;">
+                    <figure>
+                        <img src="./assets/perfil-5.jpg" alt="Um majestoso dragão avermelhado vigia seu vasto tesouro de ouro em uma caverna sombria.">
+                        <figcaption>Rebecka</figcaption>
+                    </figure>
+                </a>
+            </article>
+        </section>
+    </main>
+    <script src="./js/index.js"></script>
+    <script src="./theme.js"></script>
+</body>
+</html>
